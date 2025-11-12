@@ -1,0 +1,89 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Tic-tac-toe styles */
+.game {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.game-board {
+  padding: 0;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+  cursor: pointer;
+  color: #000;
+}
+
+.square.winner {
+  background-color: #ffeb3b;
+  color: #000;
+  font-weight: 700;
+  border-color: #fbc02d;
+  box-shadow: inset 0 0 10px rgba(255, 235, 59, 0.8);
+}
+
+.status {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
